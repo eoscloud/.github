@@ -4,7 +4,7 @@ contact_links:
     url: "https://docs.eoscloud.io"
     about: Guides and API reference for the eoscloud platform.
   - name: eoscloud customer support
-    url: "mailto:support@eoscloud.io"
+    url: "mailto:contact@eoscloud.io"
     about: Account, billing and platform issues are handled by support, not here.
   - name: netcup forum (eos)
     url: "https://forum.netcup.de/board/86-netcup-eos/"
